@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Heart Health Tracker</title>
+</head>
+<body>
+    <h2>Enter Health Details</h2>
+    <form action="/predict" method="post">
+        <input type="text" name="Age" placeholder="Age" required><br>
+        <input type="text" name="Sex" placeholder="Sex (1=Male, 0=Female)" required><br>
+        <input type="text" name="ChestPainType" placeholder="Chest Pain Type (0-3)" required><br>
+        <input type="text" name="RestingBP" placeholder="Resting BP" required><br>
+        <input type="text" name="Cholesterol" placeholder="Cholesterol" required><br>
+        <input type="text" name="FastingBS" placeholder="Fasting Blood Sugar (0 or 1)" required><br>
+        <input type="text" name="RestingECG" placeholder="Resting ECG (0-2)" required><br>
+        <input type="text" name="MaxHR" placeholder="Max Heart Rate" required><br>
+        <input type="text" name="ExerciseAngina" placeholder="Exercise Angina (0 or 1)" required><br>
+        <input type="text" name="Oldpeak" placeholder="Oldpeak" required><br>
+        <input type="text" name="ST_Slope" placeholder="ST Slope (0-2)" required><br><br>
+        <button type="submit">Check Heart Risk</button>
+    </form>
+</body>
+</html>
